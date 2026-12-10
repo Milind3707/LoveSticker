@@ -2381,7 +2381,7 @@
                 "resourceUrlPrefix": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/stickers",
                 "resourceVersion": 1,
                 "trayStickerId": "couple_love_01",
-                "updated": 1796927746080,
+                "updated": 1796928016959,
                 "stickers": [
                   {
                     "id": "couple_love_01",
@@ -2539,7 +2539,7 @@
                 "resourceUrlPrefix": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/stickers",
                 "resourceVersion": 1,
                 "trayStickerId": "cute_love_01",
-                "updated": 1796927747000,
+                "updated": 1796928017895,
                 "stickers": [
                   {
                     "id": "cute_love_01",
@@ -3249,7 +3249,7 @@
                 "resourceUrlPrefix": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/stickers",
                 "resourceVersion": 1,
                 "trayStickerId": "hand_drawn_couple_01",
-                "updated": 1796927752468,
+                "updated": 1796928023118,
                 "stickers": [
                   {
                     "id": "hand_drawn_couple_01",
@@ -3668,6 +3668,486 @@
                       "hand",
                       "drawn",
                       "couple"
+                    ],
+                    "qualified": true
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "key": "hand_drawn_couple_2",
+            "title": "Hand Drawn Couple 2",
+            "type": "pack",
+            "sortOrder": 18,
+            "lock": null,
+            "thumbUrl": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/stickers/hand_drawn_couple_2/tray.png",
+            "thumbUrlWebp": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/stickers/hand_drawn_couple_2/01.webp",
+            "tags": [
+              "hand",
+              "drawn",
+              "couple",
+              "2"
+            ],
+            "musicContent": {
+              "url": null,
+              "exta": {
+                "name": "Hand Drawn Couple 2",
+                "authorName": "Love Sticker",
+                "stickerType": "pack",
+                "isAnimated": false,
+                "resourceUrlPrefix": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/stickers",
+                "resourceVersion": 1,
+                "trayStickerId": "hand_drawn_couple_2_01",
+                "updated": 1796928028230,
+                "stickers": [
+                  {
+                    "id": "hand_drawn_couple_2_01",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/01.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_2_02",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/02.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_2_03",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/03.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_2_04",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/04.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_2_05",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/05.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_2_06",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/06.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_2_07",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/07.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_2_08",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/08.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_2_09",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/09.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_2_10",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/10.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_2_11",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/11.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_2_12",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/12.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_2_13",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/13.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_2_14",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/14.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_2_15",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/15.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_2_16",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/16.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_2_17",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/17.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_2_18",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/18.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_2_19",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/19.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_2_20",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/20.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_2_21",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/21.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_2_22",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/22.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_2_23",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/23.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_2_24",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/24.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_2_25",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/25.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_2_26",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/26.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_2_27",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/27.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_2_28",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/28.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_2_29",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/29.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_2_30",
+                    "version": 1,
+                    "file": "hand_drawn_couple_2/30.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple",
+                      "2"
                     ],
                     "qualified": true
                   }
