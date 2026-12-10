@@ -1,0 +1,3682 @@
+{
+  "success": true,
+  "errCode": 0,
+  "errMessage": null,
+  "data": {
+    "key": "home_page",
+    "title": "Love Sticker",
+    "offset": 0,
+    "sections": [
+      {
+        "key": "category",
+        "type": "category",
+        "title": "All Category",
+        "grid": 2,
+        "items": [
+          {
+            "key": "i_love_you",
+            "title": "I Love You",
+            "type": "pack",
+            "sortOrder": 0,
+            "lock": null,
+            "thumbUrl": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Red%20heart/3D/red_heart_3d.png",
+            "thumbUrlWebp": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Red%20heart/3D/red_heart_3d.png",
+            "tags": [
+              "love",
+              "i love you",
+              "heart",
+              "romantic"
+            ],
+            "musicContent": {
+              "url": null,
+              "exta": {
+                "name": "I Love You",
+                "authorName": "Love Sticker",
+                "stickerType": "pack",
+                "isAnimated": false,
+                "resourceUrlPrefix": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets",
+                "resourceVersion": 1,
+                "trayStickerId": "i_love_you_01",
+                "updated": 1796926180062,
+                "stickers": [
+                  {
+                    "id": "i_love_you_01",
+                    "version": 1,
+                    "file": "Red%20heart/3D/red_heart_3d.png",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "love",
+                      "i love you",
+                      "heart",
+                      "romantic",
+                      "red heart"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "i_love_you_02",
+                    "version": 1,
+                    "file": "Heart%20with%20arrow/3D/heart_with_arrow_3d.png",
+                    "emojis": [
+                      "💘"
+                    ],
+                    "tags": [
+                      "love",
+                      "i love you",
+                      "heart",
+                      "romantic",
+                      "heart with arrow"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "i_love_you_03",
+                    "version": 1,
+                    "file": "Love%20letter/3D/love_letter_3d.png",
+                    "emojis": [
+                      "💌"
+                    ],
+                    "tags": [
+                      "love",
+                      "i love you",
+                      "heart",
+                      "romantic",
+                      "love letter"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "i_love_you_04",
+                    "version": 1,
+                    "file": "Smiling%20face%20with%20heart-eyes/3D/smiling_face_with_heart-eyes_3d.png",
+                    "emojis": [
+                      "😍"
+                    ],
+                    "tags": [
+                      "love",
+                      "i love you",
+                      "heart",
+                      "romantic",
+                      "smiling face with heart-eyes"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "i_love_you_05",
+                    "version": 1,
+                    "file": "Smiling%20face%20with%20hearts/3D/smiling_face_with_hearts_3d.png",
+                    "emojis": [
+                      "🥰"
+                    ],
+                    "tags": [
+                      "love",
+                      "i love you",
+                      "heart",
+                      "romantic",
+                      "smiling face with hearts"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "i_love_you_06",
+                    "version": 1,
+                    "file": "Two%20hearts/3D/two_hearts_3d.png",
+                    "emojis": [
+                      "💕"
+                    ],
+                    "tags": [
+                      "love",
+                      "i love you",
+                      "heart",
+                      "romantic",
+                      "two hearts"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "i_love_you_07",
+                    "version": 1,
+                    "file": "Sparkling%20heart/3D/sparkling_heart_3d.png",
+                    "emojis": [
+                      "💖"
+                    ],
+                    "tags": [
+                      "love",
+                      "i love you",
+                      "heart",
+                      "romantic",
+                      "sparkling heart"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "i_love_you_08",
+                    "version": 1,
+                    "file": "Heart%20exclamation/3D/heart_exclamation_3d.png",
+                    "emojis": [
+                      "❣️"
+                    ],
+                    "tags": [
+                      "love",
+                      "i love you",
+                      "heart",
+                      "romantic",
+                      "heart exclamation"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "i_love_you_09",
+                    "version": 1,
+                    "file": "Revolving%20hearts/3D/revolving_hearts_3d.png",
+                    "emojis": [
+                      "💞"
+                    ],
+                    "tags": [
+                      "love",
+                      "i love you",
+                      "heart",
+                      "romantic",
+                      "revolving hearts"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "i_love_you_10",
+                    "version": 1,
+                    "file": "Growing%20heart/3D/growing_heart_3d.png",
+                    "emojis": [
+                      "💗"
+                    ],
+                    "tags": [
+                      "love",
+                      "i love you",
+                      "heart",
+                      "romantic",
+                      "growing heart"
+                    ],
+                    "qualified": true
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "key": "colorful_hearts",
+            "title": "Colorful Hearts",
+            "type": "pack",
+            "sortOrder": 1,
+            "lock": null,
+            "thumbUrl": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Pink%20heart/3D/pink_heart_3d.png",
+            "thumbUrlWebp": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Pink%20heart/3D/pink_heart_3d.png",
+            "tags": [
+              "heart",
+              "hearts",
+              "color",
+              "love symbol"
+            ],
+            "musicContent": {
+              "url": null,
+              "exta": {
+                "name": "Colorful Hearts",
+                "authorName": "Love Sticker",
+                "stickerType": "pack",
+                "isAnimated": false,
+                "resourceUrlPrefix": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets",
+                "resourceVersion": 1,
+                "trayStickerId": "colorful_hearts_01",
+                "updated": 1796926180062,
+                "stickers": [
+                  {
+                    "id": "colorful_hearts_01",
+                    "version": 1,
+                    "file": "Pink%20heart/3D/pink_heart_3d.png",
+                    "emojis": [
+                      "🩷"
+                    ],
+                    "tags": [
+                      "heart",
+                      "hearts",
+                      "color",
+                      "love symbol",
+                      "pink heart"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "colorful_hearts_02",
+                    "version": 1,
+                    "file": "Orange%20heart/3D/orange_heart_3d.png",
+                    "emojis": [
+                      "🧡"
+                    ],
+                    "tags": [
+                      "heart",
+                      "hearts",
+                      "color",
+                      "love symbol",
+                      "orange heart"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "colorful_hearts_03",
+                    "version": 1,
+                    "file": "Yellow%20heart/3D/yellow_heart_3d.png",
+                    "emojis": [
+                      "💛"
+                    ],
+                    "tags": [
+                      "heart",
+                      "hearts",
+                      "color",
+                      "love symbol",
+                      "yellow heart"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "colorful_hearts_04",
+                    "version": 1,
+                    "file": "Green%20heart/3D/green_heart_3d.png",
+                    "emojis": [
+                      "💚"
+                    ],
+                    "tags": [
+                      "heart",
+                      "hearts",
+                      "color",
+                      "love symbol",
+                      "green heart"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "colorful_hearts_05",
+                    "version": 1,
+                    "file": "Blue%20heart/3D/blue_heart_3d.png",
+                    "emojis": [
+                      "💙"
+                    ],
+                    "tags": [
+                      "heart",
+                      "hearts",
+                      "color",
+                      "love symbol",
+                      "blue heart"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "colorful_hearts_06",
+                    "version": 1,
+                    "file": "Purple%20heart/3D/purple_heart_3d.png",
+                    "emojis": [
+                      "💜"
+                    ],
+                    "tags": [
+                      "heart",
+                      "hearts",
+                      "color",
+                      "love symbol",
+                      "purple heart"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "colorful_hearts_07",
+                    "version": 1,
+                    "file": "Light%20blue%20heart/3D/light_blue_heart_3d.png",
+                    "emojis": [
+                      "🩵"
+                    ],
+                    "tags": [
+                      "heart",
+                      "hearts",
+                      "color",
+                      "love symbol",
+                      "light blue heart"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "colorful_hearts_08",
+                    "version": 1,
+                    "file": "White%20heart/3D/white_heart_3d.png",
+                    "emojis": [
+                      "🤍"
+                    ],
+                    "tags": [
+                      "heart",
+                      "hearts",
+                      "color",
+                      "love symbol",
+                      "white heart"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "colorful_hearts_09",
+                    "version": 1,
+                    "file": "Black%20heart/3D/black_heart_3d.png",
+                    "emojis": [
+                      "🖤"
+                    ],
+                    "tags": [
+                      "heart",
+                      "hearts",
+                      "color",
+                      "love symbol",
+                      "black heart"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "colorful_hearts_10",
+                    "version": 1,
+                    "file": "Brown%20heart/3D/brown_heart_3d.png",
+                    "emojis": [
+                      "🤎"
+                    ],
+                    "tags": [
+                      "heart",
+                      "hearts",
+                      "color",
+                      "love symbol",
+                      "brown heart"
+                    ],
+                    "qualified": true
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "key": "hug_kiss",
+            "title": "Hug & Kiss",
+            "type": "pack",
+            "sortOrder": 2,
+            "lock": null,
+            "thumbUrl": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Face%20blowing%20a%20kiss/3D/face_blowing_a_kiss_3d.png",
+            "thumbUrlWebp": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Face%20blowing%20a%20kiss/3D/face_blowing_a_kiss_3d.png",
+            "tags": [
+              "hug",
+              "kiss",
+              "cuddle",
+              "lips"
+            ],
+            "musicContent": {
+              "url": null,
+              "exta": {
+                "name": "Hug & Kiss",
+                "authorName": "Love Sticker",
+                "stickerType": "pack",
+                "isAnimated": false,
+                "resourceUrlPrefix": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets",
+                "resourceVersion": 1,
+                "trayStickerId": "hug_kiss_01",
+                "updated": 1796926180062,
+                "stickers": [
+                  {
+                    "id": "hug_kiss_01",
+                    "version": 1,
+                    "file": "Face%20blowing%20a%20kiss/3D/face_blowing_a_kiss_3d.png",
+                    "emojis": [
+                      "😘"
+                    ],
+                    "tags": [
+                      "hug",
+                      "kiss",
+                      "cuddle",
+                      "lips",
+                      "face blowing a kiss"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hug_kiss_02",
+                    "version": 1,
+                    "file": "Kiss%20mark/3D/kiss_mark_3d.png",
+                    "emojis": [
+                      "💋"
+                    ],
+                    "tags": [
+                      "hug",
+                      "kiss",
+                      "cuddle",
+                      "lips",
+                      "kiss mark"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hug_kiss_03",
+                    "version": 1,
+                    "file": "Kissing%20face/3D/kissing_face_3d.png",
+                    "emojis": [
+                      "😗"
+                    ],
+                    "tags": [
+                      "hug",
+                      "kiss",
+                      "cuddle",
+                      "lips",
+                      "kissing face"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hug_kiss_04",
+                    "version": 1,
+                    "file": "Kissing%20face%20with%20closed%20eyes/3D/kissing_face_with_closed_eyes_3d.png",
+                    "emojis": [
+                      "😚"
+                    ],
+                    "tags": [
+                      "hug",
+                      "kiss",
+                      "cuddle",
+                      "lips",
+                      "kissing face with closed eyes"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hug_kiss_05",
+                    "version": 1,
+                    "file": "Kissing%20face%20with%20smiling%20eyes/3D/kissing_face_with_smiling_eyes_3d.png",
+                    "emojis": [
+                      "😙"
+                    ],
+                    "tags": [
+                      "hug",
+                      "kiss",
+                      "cuddle",
+                      "lips",
+                      "kissing face with smiling eyes"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hug_kiss_06",
+                    "version": 1,
+                    "file": "Kissing%20cat/3D/kissing_cat_3d.png",
+                    "emojis": [
+                      "😽"
+                    ],
+                    "tags": [
+                      "hug",
+                      "kiss",
+                      "cuddle",
+                      "lips",
+                      "kissing cat"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hug_kiss_07",
+                    "version": 1,
+                    "file": "Hugging%20face/3D/hugging_face_3d.png",
+                    "emojis": [
+                      "🤗"
+                    ],
+                    "tags": [
+                      "hug",
+                      "kiss",
+                      "cuddle",
+                      "lips",
+                      "hugging face"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hug_kiss_08",
+                    "version": 1,
+                    "file": "People%20hugging/3D/people_hugging_3d.png",
+                    "emojis": [
+                      "🫂"
+                    ],
+                    "tags": [
+                      "hug",
+                      "kiss",
+                      "cuddle",
+                      "lips",
+                      "people hugging"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hug_kiss_09",
+                    "version": 1,
+                    "file": "Mouth/3D/mouth_3d.png",
+                    "emojis": [
+                      "👄"
+                    ],
+                    "tags": [
+                      "hug",
+                      "kiss",
+                      "cuddle",
+                      "lips",
+                      "mouth"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hug_kiss_10",
+                    "version": 1,
+                    "file": "Biting%20lip/3D/biting_lip_3d.png",
+                    "emojis": [
+                      "🫦"
+                    ],
+                    "tags": [
+                      "hug",
+                      "kiss",
+                      "cuddle",
+                      "lips",
+                      "biting lip"
+                    ],
+                    "qualified": true
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "key": "miss_you",
+            "title": "Miss You",
+            "type": "pack",
+            "sortOrder": 3,
+            "lock": null,
+            "thumbUrl": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Pleading%20face/3D/pleading_face_3d.png",
+            "thumbUrlWebp": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Pleading%20face/3D/pleading_face_3d.png",
+            "tags": [
+              "miss you",
+              "sad",
+              "broken heart",
+              "crying"
+            ],
+            "musicContent": {
+              "url": null,
+              "exta": {
+                "name": "Miss You",
+                "authorName": "Love Sticker",
+                "stickerType": "pack",
+                "isAnimated": false,
+                "resourceUrlPrefix": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets",
+                "resourceVersion": 1,
+                "trayStickerId": "miss_you_01",
+                "updated": 1796926180062,
+                "stickers": [
+                  {
+                    "id": "miss_you_01",
+                    "version": 1,
+                    "file": "Pleading%20face/3D/pleading_face_3d.png",
+                    "emojis": [
+                      "🥺"
+                    ],
+                    "tags": [
+                      "miss you",
+                      "sad",
+                      "broken heart",
+                      "crying",
+                      "pleading face"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "miss_you_02",
+                    "version": 1,
+                    "file": "Broken%20heart/3D/broken_heart_3d.png",
+                    "emojis": [
+                      "💔"
+                    ],
+                    "tags": [
+                      "miss you",
+                      "sad",
+                      "broken heart",
+                      "crying",
+                      "broken heart"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "miss_you_03",
+                    "version": 1,
+                    "file": "Crying%20face/3D/crying_face_3d.png",
+                    "emojis": [
+                      "😢"
+                    ],
+                    "tags": [
+                      "miss you",
+                      "sad",
+                      "broken heart",
+                      "crying",
+                      "crying face"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "miss_you_04",
+                    "version": 1,
+                    "file": "Loudly%20crying%20face/3D/loudly_crying_face_3d.png",
+                    "emojis": [
+                      "😭"
+                    ],
+                    "tags": [
+                      "miss you",
+                      "sad",
+                      "broken heart",
+                      "crying",
+                      "loudly crying face"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "miss_you_05",
+                    "version": 1,
+                    "file": "Pensive%20face/3D/pensive_face_3d.png",
+                    "emojis": [
+                      "😔"
+                    ],
+                    "tags": [
+                      "miss you",
+                      "sad",
+                      "broken heart",
+                      "crying",
+                      "pensive face"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "miss_you_06",
+                    "version": 1,
+                    "file": "Face%20holding%20back%20tears/3D/face_holding_back_tears_3d.png",
+                    "emojis": [
+                      "🥹"
+                    ],
+                    "tags": [
+                      "miss you",
+                      "sad",
+                      "broken heart",
+                      "crying",
+                      "face holding back tears"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "miss_you_07",
+                    "version": 1,
+                    "file": "Smiling%20face%20with%20tear/3D/smiling_face_with_tear_3d.png",
+                    "emojis": [
+                      "🥲"
+                    ],
+                    "tags": [
+                      "miss you",
+                      "sad",
+                      "broken heart",
+                      "crying",
+                      "smiling face with tear"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "miss_you_08",
+                    "version": 1,
+                    "file": "Disappointed%20face/3D/disappointed_face_3d.png",
+                    "emojis": [
+                      "😞"
+                    ],
+                    "tags": [
+                      "miss you",
+                      "sad",
+                      "broken heart",
+                      "crying",
+                      "disappointed face"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "miss_you_09",
+                    "version": 1,
+                    "file": "Mending%20heart/3D/mending_heart_3d.png",
+                    "emojis": [
+                      "❤️‍🩹"
+                    ],
+                    "tags": [
+                      "miss you",
+                      "sad",
+                      "broken heart",
+                      "crying",
+                      "mending heart"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "miss_you_10",
+                    "version": 1,
+                    "file": "Crying%20cat/3D/crying_cat_3d.png",
+                    "emojis": [
+                      "😿"
+                    ],
+                    "tags": [
+                      "miss you",
+                      "sad",
+                      "broken heart",
+                      "crying",
+                      "crying cat"
+                    ],
+                    "qualified": true
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "key": "good_morning",
+            "title": "Good Morning Love",
+            "type": "pack",
+            "sortOrder": 4,
+            "lock": null,
+            "thumbUrl": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Sun%20with%20face/3D/sun_with_face_3d.png",
+            "thumbUrlWebp": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Sun%20with%20face/3D/sun_with_face_3d.png",
+            "tags": [
+              "good morning",
+              "morning",
+              "gm",
+              "sun"
+            ],
+            "musicContent": {
+              "url": null,
+              "exta": {
+                "name": "Good Morning Love",
+                "authorName": "Love Sticker",
+                "stickerType": "pack",
+                "isAnimated": false,
+                "resourceUrlPrefix": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets",
+                "resourceVersion": 1,
+                "trayStickerId": "good_morning_01",
+                "updated": 1796926180062,
+                "stickers": [
+                  {
+                    "id": "good_morning_01",
+                    "version": 1,
+                    "file": "Sun%20with%20face/3D/sun_with_face_3d.png",
+                    "emojis": [
+                      "🌞"
+                    ],
+                    "tags": [
+                      "good morning",
+                      "morning",
+                      "gm",
+                      "sun",
+                      "sun with face"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "good_morning_02",
+                    "version": 1,
+                    "file": "Sunrise/3D/sunrise_3d.png",
+                    "emojis": [
+                      "🌅"
+                    ],
+                    "tags": [
+                      "good morning",
+                      "morning",
+                      "gm",
+                      "sun",
+                      "sunrise"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "good_morning_03",
+                    "version": 1,
+                    "file": "Sunrise%20over%20mountains/3D/sunrise_over_mountains_3d.png",
+                    "emojis": [
+                      "🌄"
+                    ],
+                    "tags": [
+                      "good morning",
+                      "morning",
+                      "gm",
+                      "sun",
+                      "sunrise over mountains"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "good_morning_04",
+                    "version": 1,
+                    "file": "Hot%20beverage/3D/hot_beverage_3d.png",
+                    "emojis": [
+                      "☕"
+                    ],
+                    "tags": [
+                      "good morning",
+                      "morning",
+                      "gm",
+                      "sun",
+                      "hot beverage"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "good_morning_05",
+                    "version": 1,
+                    "file": "Sunflower/3D/sunflower_3d.png",
+                    "emojis": [
+                      "🌻"
+                    ],
+                    "tags": [
+                      "good morning",
+                      "morning",
+                      "gm",
+                      "sun",
+                      "sunflower"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "good_morning_06",
+                    "version": 1,
+                    "file": "Croissant/3D/croissant_3d.png",
+                    "emojis": [
+                      "🥐"
+                    ],
+                    "tags": [
+                      "good morning",
+                      "morning",
+                      "gm",
+                      "sun",
+                      "croissant"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "good_morning_07",
+                    "version": 1,
+                    "file": "Smiling%20face%20with%20smiling%20eyes/3D/smiling_face_with_smiling_eyes_3d.png",
+                    "emojis": [
+                      "😊"
+                    ],
+                    "tags": [
+                      "good morning",
+                      "morning",
+                      "gm",
+                      "sun",
+                      "smiling face with smiling eyes"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "good_morning_08",
+                    "version": 1,
+                    "file": "Blossom/3D/blossom_3d.png",
+                    "emojis": [
+                      "🌼"
+                    ],
+                    "tags": [
+                      "good morning",
+                      "morning",
+                      "gm",
+                      "sun",
+                      "blossom"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "good_morning_09",
+                    "version": 1,
+                    "file": "Alarm%20clock/3D/alarm_clock_3d.png",
+                    "emojis": [
+                      "⏰"
+                    ],
+                    "tags": [
+                      "good morning",
+                      "morning",
+                      "gm",
+                      "sun",
+                      "alarm clock"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "good_morning_10",
+                    "version": 1,
+                    "file": "Grinning%20face/3D/grinning_face_3d.png",
+                    "emojis": [
+                      "😀"
+                    ],
+                    "tags": [
+                      "good morning",
+                      "morning",
+                      "gm",
+                      "sun",
+                      "grinning face"
+                    ],
+                    "qualified": true
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "key": "good_night",
+            "title": "Good Night Love",
+            "type": "pack",
+            "sortOrder": 5,
+            "lock": null,
+            "thumbUrl": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Crescent%20moon/3D/crescent_moon_3d.png",
+            "thumbUrlWebp": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Crescent%20moon/3D/crescent_moon_3d.png",
+            "tags": [
+              "good night",
+              "night",
+              "sweet dreams",
+              "gn",
+              "moon"
+            ],
+            "musicContent": {
+              "url": null,
+              "exta": {
+                "name": "Good Night Love",
+                "authorName": "Love Sticker",
+                "stickerType": "pack",
+                "isAnimated": false,
+                "resourceUrlPrefix": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets",
+                "resourceVersion": 1,
+                "trayStickerId": "good_night_01",
+                "updated": 1796926180062,
+                "stickers": [
+                  {
+                    "id": "good_night_01",
+                    "version": 1,
+                    "file": "Crescent%20moon/3D/crescent_moon_3d.png",
+                    "emojis": [
+                      "🌙"
+                    ],
+                    "tags": [
+                      "good night",
+                      "night",
+                      "sweet dreams",
+                      "gn",
+                      "moon",
+                      "crescent moon"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "good_night_02",
+                    "version": 1,
+                    "file": "Night%20with%20stars/3D/night_with_stars_3d.png",
+                    "emojis": [
+                      "🌃"
+                    ],
+                    "tags": [
+                      "good night",
+                      "night",
+                      "sweet dreams",
+                      "gn",
+                      "moon",
+                      "night with stars"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "good_night_03",
+                    "version": 1,
+                    "file": "Sleeping%20face/3D/sleeping_face_3d.png",
+                    "emojis": [
+                      "😴"
+                    ],
+                    "tags": [
+                      "good night",
+                      "night",
+                      "sweet dreams",
+                      "gn",
+                      "moon",
+                      "sleeping face"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "good_night_04",
+                    "version": 1,
+                    "file": "Zzz/3D/zzz_3d.png",
+                    "emojis": [
+                      "💤"
+                    ],
+                    "tags": [
+                      "good night",
+                      "night",
+                      "sweet dreams",
+                      "gn",
+                      "moon",
+                      "zzz"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "good_night_05",
+                    "version": 1,
+                    "file": "Bed/3D/bed_3d.png",
+                    "emojis": [
+                      "🛏️"
+                    ],
+                    "tags": [
+                      "good night",
+                      "night",
+                      "sweet dreams",
+                      "gn",
+                      "moon",
+                      "bed"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "good_night_06",
+                    "version": 1,
+                    "file": "Full%20moon%20face/3D/full_moon_face_3d.png",
+                    "emojis": [
+                      "🌝"
+                    ],
+                    "tags": [
+                      "good night",
+                      "night",
+                      "sweet dreams",
+                      "gn",
+                      "moon",
+                      "full moon face"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "good_night_07",
+                    "version": 1,
+                    "file": "First%20quarter%20moon%20face/3D/first_quarter_moon_face_3d.png",
+                    "emojis": [
+                      "🌛"
+                    ],
+                    "tags": [
+                      "good night",
+                      "night",
+                      "sweet dreams",
+                      "gn",
+                      "moon",
+                      "first quarter moon face"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "good_night_08",
+                    "version": 1,
+                    "file": "Milky%20way/3D/milky_way_3d.png",
+                    "emojis": [
+                      "🌌"
+                    ],
+                    "tags": [
+                      "good night",
+                      "night",
+                      "sweet dreams",
+                      "gn",
+                      "moon",
+                      "milky way"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "good_night_09",
+                    "version": 1,
+                    "file": "Glowing%20star/3D/glowing_star_3d.png",
+                    "emojis": [
+                      "🌟"
+                    ],
+                    "tags": [
+                      "good night",
+                      "night",
+                      "sweet dreams",
+                      "gn",
+                      "moon",
+                      "glowing star"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "good_night_10",
+                    "version": 1,
+                    "file": "Shooting%20star/3D/shooting_star_3d.png",
+                    "emojis": [
+                      "🌠"
+                    ],
+                    "tags": [
+                      "good night",
+                      "night",
+                      "sweet dreams",
+                      "gn",
+                      "moon",
+                      "shooting star"
+                    ],
+                    "qualified": true
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "key": "cute_teddy",
+            "title": "Cute Teddy & Pets",
+            "type": "pack",
+            "sortOrder": 6,
+            "lock": null,
+            "thumbUrl": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Teddy%20bear/3D/teddy_bear_3d.png",
+            "thumbUrlWebp": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Teddy%20bear/3D/teddy_bear_3d.png",
+            "tags": [
+              "teddy",
+              "bear",
+              "cute",
+              "cat",
+              "dog",
+              "animal"
+            ],
+            "musicContent": {
+              "url": null,
+              "exta": {
+                "name": "Cute Teddy & Pets",
+                "authorName": "Love Sticker",
+                "stickerType": "pack",
+                "isAnimated": false,
+                "resourceUrlPrefix": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets",
+                "resourceVersion": 1,
+                "trayStickerId": "cute_teddy_01",
+                "updated": 1796926180062,
+                "stickers": [
+                  {
+                    "id": "cute_teddy_01",
+                    "version": 1,
+                    "file": "Teddy%20bear/3D/teddy_bear_3d.png",
+                    "emojis": [
+                      "🧸"
+                    ],
+                    "tags": [
+                      "teddy",
+                      "bear",
+                      "cute",
+                      "cat",
+                      "dog",
+                      "animal",
+                      "teddy bear"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "cute_teddy_02",
+                    "version": 1,
+                    "file": "Smiling%20cat%20with%20heart-eyes/3D/smiling_cat_with_heart-eyes_3d.png",
+                    "emojis": [
+                      "😻"
+                    ],
+                    "tags": [
+                      "teddy",
+                      "bear",
+                      "cute",
+                      "cat",
+                      "dog",
+                      "animal",
+                      "smiling cat with heart-eyes"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "cute_teddy_03",
+                    "version": 1,
+                    "file": "Bear/3D/bear_3d.png",
+                    "emojis": [
+                      "🐻"
+                    ],
+                    "tags": [
+                      "teddy",
+                      "bear",
+                      "cute",
+                      "cat",
+                      "dog",
+                      "animal",
+                      "bear"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "cute_teddy_04",
+                    "version": 1,
+                    "file": "Panda/3D/panda_3d.png",
+                    "emojis": [
+                      "🐼"
+                    ],
+                    "tags": [
+                      "teddy",
+                      "bear",
+                      "cute",
+                      "cat",
+                      "dog",
+                      "animal",
+                      "panda"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "cute_teddy_05",
+                    "version": 1,
+                    "file": "Rabbit%20face/3D/rabbit_face_3d.png",
+                    "emojis": [
+                      "🐰"
+                    ],
+                    "tags": [
+                      "teddy",
+                      "bear",
+                      "cute",
+                      "cat",
+                      "dog",
+                      "animal",
+                      "rabbit face"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "cute_teddy_06",
+                    "version": 1,
+                    "file": "Dog%20face/3D/dog_face_3d.png",
+                    "emojis": [
+                      "🐶"
+                    ],
+                    "tags": [
+                      "teddy",
+                      "bear",
+                      "cute",
+                      "cat",
+                      "dog",
+                      "animal",
+                      "dog face"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "cute_teddy_07",
+                    "version": 1,
+                    "file": "Cat%20face/3D/cat_face_3d.png",
+                    "emojis": [
+                      "🐱"
+                    ],
+                    "tags": [
+                      "teddy",
+                      "bear",
+                      "cute",
+                      "cat",
+                      "dog",
+                      "animal",
+                      "cat face"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "cute_teddy_08",
+                    "version": 1,
+                    "file": "Koala/3D/koala_3d.png",
+                    "emojis": [
+                      "🐨"
+                    ],
+                    "tags": [
+                      "teddy",
+                      "bear",
+                      "cute",
+                      "cat",
+                      "dog",
+                      "animal",
+                      "koala"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "cute_teddy_09",
+                    "version": 1,
+                    "file": "Hamster/3D/hamster_3d.png",
+                    "emojis": [
+                      "🐹"
+                    ],
+                    "tags": [
+                      "teddy",
+                      "bear",
+                      "cute",
+                      "cat",
+                      "dog",
+                      "animal",
+                      "hamster"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "cute_teddy_10",
+                    "version": 1,
+                    "file": "Baby%20chick/3D/baby_chick_3d.png",
+                    "emojis": [
+                      "🐤"
+                    ],
+                    "tags": [
+                      "teddy",
+                      "bear",
+                      "cute",
+                      "cat",
+                      "dog",
+                      "animal",
+                      "baby chick"
+                    ],
+                    "qualified": true
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "key": "valentine",
+            "title": "Valentine & Flowers",
+            "type": "pack",
+            "sortOrder": 7,
+            "lock": null,
+            "thumbUrl": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Rose/3D/rose_3d.png",
+            "thumbUrlWebp": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Rose/3D/rose_3d.png",
+            "tags": [
+              "valentine",
+              "rose",
+              "flower",
+              "gift",
+              "14 feb"
+            ],
+            "musicContent": {
+              "url": null,
+              "exta": {
+                "name": "Valentine & Flowers",
+                "authorName": "Love Sticker",
+                "stickerType": "pack",
+                "isAnimated": false,
+                "resourceUrlPrefix": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets",
+                "resourceVersion": 1,
+                "trayStickerId": "valentine_01",
+                "updated": 1796926180062,
+                "stickers": [
+                  {
+                    "id": "valentine_01",
+                    "version": 1,
+                    "file": "Rose/3D/rose_3d.png",
+                    "emojis": [
+                      "🌹"
+                    ],
+                    "tags": [
+                      "valentine",
+                      "rose",
+                      "flower",
+                      "gift",
+                      "14 feb",
+                      "rose"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "valentine_02",
+                    "version": 1,
+                    "file": "Bouquet/3D/bouquet_3d.png",
+                    "emojis": [
+                      "💐"
+                    ],
+                    "tags": [
+                      "valentine",
+                      "rose",
+                      "flower",
+                      "gift",
+                      "14 feb",
+                      "bouquet"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "valentine_03",
+                    "version": 1,
+                    "file": "Tulip/3D/tulip_3d.png",
+                    "emojis": [
+                      "🌷"
+                    ],
+                    "tags": [
+                      "valentine",
+                      "rose",
+                      "flower",
+                      "gift",
+                      "14 feb",
+                      "tulip"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "valentine_04",
+                    "version": 1,
+                    "file": "Cherry%20blossom/3D/cherry_blossom_3d.png",
+                    "emojis": [
+                      "🌸"
+                    ],
+                    "tags": [
+                      "valentine",
+                      "rose",
+                      "flower",
+                      "gift",
+                      "14 feb",
+                      "cherry blossom"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "valentine_05",
+                    "version": 1,
+                    "file": "Hibiscus/3D/hibiscus_3d.png",
+                    "emojis": [
+                      "🌺"
+                    ],
+                    "tags": [
+                      "valentine",
+                      "rose",
+                      "flower",
+                      "gift",
+                      "14 feb",
+                      "hibiscus"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "valentine_06",
+                    "version": 1,
+                    "file": "Heart%20with%20ribbon/3D/heart_with_ribbon_3d.png",
+                    "emojis": [
+                      "💝"
+                    ],
+                    "tags": [
+                      "valentine",
+                      "rose",
+                      "flower",
+                      "gift",
+                      "14 feb",
+                      "heart with ribbon"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "valentine_07",
+                    "version": 1,
+                    "file": "Wrapped%20gift/3D/wrapped_gift_3d.png",
+                    "emojis": [
+                      "🎁"
+                    ],
+                    "tags": [
+                      "valentine",
+                      "rose",
+                      "flower",
+                      "gift",
+                      "14 feb",
+                      "wrapped gift"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "valentine_08",
+                    "version": 1,
+                    "file": "Chocolate%20bar/3D/chocolate_bar_3d.png",
+                    "emojis": [
+                      "🍫"
+                    ],
+                    "tags": [
+                      "valentine",
+                      "rose",
+                      "flower",
+                      "gift",
+                      "14 feb",
+                      "chocolate bar"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "valentine_09",
+                    "version": 1,
+                    "file": "Heart%20decoration/3D/heart_decoration_3d.png",
+                    "emojis": [
+                      "💟"
+                    ],
+                    "tags": [
+                      "valentine",
+                      "rose",
+                      "flower",
+                      "gift",
+                      "14 feb",
+                      "heart decoration"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "valentine_10",
+                    "version": 1,
+                    "file": "Candy/3D/candy_3d.png",
+                    "emojis": [
+                      "🍬"
+                    ],
+                    "tags": [
+                      "valentine",
+                      "rose",
+                      "flower",
+                      "gift",
+                      "14 feb",
+                      "candy"
+                    ],
+                    "qualified": true
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "key": "sorry",
+            "title": "Sorry",
+            "type": "pack",
+            "sortOrder": 8,
+            "lock": null,
+            "thumbUrl": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Pleading%20face/3D/pleading_face_3d.png",
+            "thumbUrlWebp": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Pleading%20face/3D/pleading_face_3d.png",
+            "tags": [
+              "sorry",
+              "apology",
+              "forgive me",
+              "please"
+            ],
+            "musicContent": {
+              "url": null,
+              "exta": {
+                "name": "Sorry",
+                "authorName": "Love Sticker",
+                "stickerType": "pack",
+                "isAnimated": false,
+                "resourceUrlPrefix": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets",
+                "resourceVersion": 1,
+                "trayStickerId": "sorry_01",
+                "updated": 1796926180062,
+                "stickers": [
+                  {
+                    "id": "sorry_01",
+                    "version": 1,
+                    "file": "Pleading%20face/3D/pleading_face_3d.png",
+                    "emojis": [
+                      "🥺"
+                    ],
+                    "tags": [
+                      "sorry",
+                      "apology",
+                      "forgive me",
+                      "please",
+                      "pleading face"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "sorry_02",
+                    "version": 1,
+                    "file": "Smiling%20face%20with%20halo/3D/smiling_face_with_halo_3d.png",
+                    "emojis": [
+                      "😇"
+                    ],
+                    "tags": [
+                      "sorry",
+                      "apology",
+                      "forgive me",
+                      "please",
+                      "smiling face with halo"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "sorry_03",
+                    "version": 1,
+                    "file": "White%20flag/3D/white_flag_3d.png",
+                    "emojis": [
+                      "🏳️"
+                    ],
+                    "tags": [
+                      "sorry",
+                      "apology",
+                      "forgive me",
+                      "please",
+                      "white flag"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "sorry_04",
+                    "version": 1,
+                    "file": "Relieved%20face/3D/relieved_face_3d.png",
+                    "emojis": [
+                      "😌"
+                    ],
+                    "tags": [
+                      "sorry",
+                      "apology",
+                      "forgive me",
+                      "please",
+                      "relieved face"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "sorry_05",
+                    "version": 1,
+                    "file": "Face%20holding%20back%20tears/3D/face_holding_back_tears_3d.png",
+                    "emojis": [
+                      "🥹"
+                    ],
+                    "tags": [
+                      "sorry",
+                      "apology",
+                      "forgive me",
+                      "please",
+                      "face holding back tears"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "sorry_06",
+                    "version": 1,
+                    "file": "Downcast%20face%20with%20sweat/3D/downcast_face_with_sweat_3d.png",
+                    "emojis": [
+                      "😓"
+                    ],
+                    "tags": [
+                      "sorry",
+                      "apology",
+                      "forgive me",
+                      "please",
+                      "downcast face with sweat"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "sorry_07",
+                    "version": 1,
+                    "file": "Persevering%20face/3D/persevering_face_3d.png",
+                    "emojis": [
+                      "😣"
+                    ],
+                    "tags": [
+                      "sorry",
+                      "apology",
+                      "forgive me",
+                      "please",
+                      "persevering face"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "sorry_08",
+                    "version": 1,
+                    "file": "Worried%20face/3D/worried_face_3d.png",
+                    "emojis": [
+                      "😟"
+                    ],
+                    "tags": [
+                      "sorry",
+                      "apology",
+                      "forgive me",
+                      "please",
+                      "worried face"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "sorry_09",
+                    "version": 1,
+                    "file": "Sad%20but%20relieved%20face/3D/sad_but_relieved_face_3d.png",
+                    "emojis": [
+                      "😥"
+                    ],
+                    "tags": [
+                      "sorry",
+                      "apology",
+                      "forgive me",
+                      "please",
+                      "sad but relieved face"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "sorry_10",
+                    "version": 1,
+                    "file": "Pouting%20face/3D/pouting_face_3d.png",
+                    "emojis": [
+                      "😡"
+                    ],
+                    "tags": [
+                      "sorry",
+                      "apology",
+                      "forgive me",
+                      "please",
+                      "pouting face"
+                    ],
+                    "qualified": true
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "key": "anniversary",
+            "title": "Anniversary & Party",
+            "type": "pack",
+            "sortOrder": 9,
+            "lock": null,
+            "thumbUrl": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Ring/3D/ring_3d.png",
+            "thumbUrlWebp": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Ring/3D/ring_3d.png",
+            "tags": [
+              "anniversary",
+              "wedding",
+              "celebration",
+              "party",
+              "ring"
+            ],
+            "musicContent": {
+              "url": null,
+              "exta": {
+                "name": "Anniversary & Party",
+                "authorName": "Love Sticker",
+                "stickerType": "pack",
+                "isAnimated": false,
+                "resourceUrlPrefix": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets",
+                "resourceVersion": 1,
+                "trayStickerId": "anniversary_01",
+                "updated": 1796926180062,
+                "stickers": [
+                  {
+                    "id": "anniversary_01",
+                    "version": 1,
+                    "file": "Ring/3D/ring_3d.png",
+                    "emojis": [
+                      "💍"
+                    ],
+                    "tags": [
+                      "anniversary",
+                      "wedding",
+                      "celebration",
+                      "party",
+                      "ring",
+                      "ring"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "anniversary_02",
+                    "version": 1,
+                    "file": "Wedding/3D/wedding_3d.png",
+                    "emojis": [
+                      "💒"
+                    ],
+                    "tags": [
+                      "anniversary",
+                      "wedding",
+                      "celebration",
+                      "party",
+                      "ring",
+                      "wedding"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "anniversary_03",
+                    "version": 1,
+                    "file": "Bottle%20with%20popping%20cork/3D/bottle_with_popping_cork_3d.png",
+                    "emojis": [
+                      "🍾"
+                    ],
+                    "tags": [
+                      "anniversary",
+                      "wedding",
+                      "celebration",
+                      "party",
+                      "ring",
+                      "bottle with popping cork"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "anniversary_04",
+                    "version": 1,
+                    "file": "Clinking%20glasses/3D/clinking_glasses_3d.png",
+                    "emojis": [
+                      "🥂"
+                    ],
+                    "tags": [
+                      "anniversary",
+                      "wedding",
+                      "celebration",
+                      "party",
+                      "ring",
+                      "clinking glasses"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "anniversary_05",
+                    "version": 1,
+                    "file": "Birthday%20cake/3D/birthday_cake_3d.png",
+                    "emojis": [
+                      "🎂"
+                    ],
+                    "tags": [
+                      "anniversary",
+                      "wedding",
+                      "celebration",
+                      "party",
+                      "ring",
+                      "birthday cake"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "anniversary_06",
+                    "version": 1,
+                    "file": "Party%20popper/3D/party_popper_3d.png",
+                    "emojis": [
+                      "🎉"
+                    ],
+                    "tags": [
+                      "anniversary",
+                      "wedding",
+                      "celebration",
+                      "party",
+                      "ring",
+                      "party popper"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "anniversary_07",
+                    "version": 1,
+                    "file": "Confetti%20ball/3D/confetti_ball_3d.png",
+                    "emojis": [
+                      "🎊"
+                    ],
+                    "tags": [
+                      "anniversary",
+                      "wedding",
+                      "celebration",
+                      "party",
+                      "ring",
+                      "confetti ball"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "anniversary_08",
+                    "version": 1,
+                    "file": "Gem%20stone/3D/gem_stone_3d.png",
+                    "emojis": [
+                      "💎"
+                    ],
+                    "tags": [
+                      "anniversary",
+                      "wedding",
+                      "celebration",
+                      "party",
+                      "ring",
+                      "gem stone"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "anniversary_09",
+                    "version": 1,
+                    "file": "Balloon/3D/balloon_3d.png",
+                    "emojis": [
+                      "🎈"
+                    ],
+                    "tags": [
+                      "anniversary",
+                      "wedding",
+                      "celebration",
+                      "party",
+                      "ring",
+                      "balloon"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "anniversary_10",
+                    "version": 1,
+                    "file": "Fireworks/3D/fireworks_3d.png",
+                    "emojis": [
+                      "🎆"
+                    ],
+                    "tags": [
+                      "anniversary",
+                      "wedding",
+                      "celebration",
+                      "party",
+                      "ring",
+                      "fireworks"
+                    ],
+                    "qualified": true
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "key": "flirty",
+            "title": "Flirty",
+            "type": "pack",
+            "sortOrder": 10,
+            "lock": null,
+            "thumbUrl": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Winking%20face/3D/winking_face_3d.png",
+            "thumbUrlWebp": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Winking%20face/3D/winking_face_3d.png",
+            "tags": [
+              "flirt",
+              "wink",
+              "hot",
+              "naughty"
+            ],
+            "musicContent": {
+              "url": null,
+              "exta": {
+                "name": "Flirty",
+                "authorName": "Love Sticker",
+                "stickerType": "pack",
+                "isAnimated": false,
+                "resourceUrlPrefix": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets",
+                "resourceVersion": 1,
+                "trayStickerId": "flirty_01",
+                "updated": 1796926180062,
+                "stickers": [
+                  {
+                    "id": "flirty_01",
+                    "version": 1,
+                    "file": "Winking%20face/3D/winking_face_3d.png",
+                    "emojis": [
+                      "😉"
+                    ],
+                    "tags": [
+                      "flirt",
+                      "wink",
+                      "hot",
+                      "naughty",
+                      "winking face"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "flirty_02",
+                    "version": 1,
+                    "file": "Smirking%20face/3D/smirking_face_3d.png",
+                    "emojis": [
+                      "😏"
+                    ],
+                    "tags": [
+                      "flirt",
+                      "wink",
+                      "hot",
+                      "naughty",
+                      "smirking face"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "flirty_03",
+                    "version": 1,
+                    "file": "Winking%20face%20with%20tongue/3D/winking_face_with_tongue_3d.png",
+                    "emojis": [
+                      "😜"
+                    ],
+                    "tags": [
+                      "flirt",
+                      "wink",
+                      "hot",
+                      "naughty",
+                      "winking face with tongue"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "flirty_04",
+                    "version": 1,
+                    "file": "Face%20with%20tongue/3D/face_with_tongue_3d.png",
+                    "emojis": [
+                      "😛"
+                    ],
+                    "tags": [
+                      "flirt",
+                      "wink",
+                      "hot",
+                      "naughty",
+                      "face with tongue"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "flirty_05",
+                    "version": 1,
+                    "file": "Smiling%20face%20with%20sunglasses/3D/smiling_face_with_sunglasses_3d.png",
+                    "emojis": [
+                      "😎"
+                    ],
+                    "tags": [
+                      "flirt",
+                      "wink",
+                      "hot",
+                      "naughty",
+                      "smiling face with sunglasses"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "flirty_06",
+                    "version": 1,
+                    "file": "Heart%20on%20fire/3D/heart_on_fire_3d.png",
+                    "emojis": [
+                      "❤️‍🔥"
+                    ],
+                    "tags": [
+                      "flirt",
+                      "wink",
+                      "hot",
+                      "naughty",
+                      "heart on fire"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "flirty_07",
+                    "version": 1,
+                    "file": "Fire/3D/fire_3d.png",
+                    "emojis": [
+                      "🔥"
+                    ],
+                    "tags": [
+                      "flirt",
+                      "wink",
+                      "hot",
+                      "naughty",
+                      "fire"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "flirty_08",
+                    "version": 1,
+                    "file": "Lipstick/3D/lipstick_3d.png",
+                    "emojis": [
+                      "💄"
+                    ],
+                    "tags": [
+                      "flirt",
+                      "wink",
+                      "hot",
+                      "naughty",
+                      "lipstick"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "flirty_09",
+                    "version": 1,
+                    "file": "Star-struck/3D/star-struck_3d.png",
+                    "emojis": [
+                      "🤩"
+                    ],
+                    "tags": [
+                      "flirt",
+                      "wink",
+                      "hot",
+                      "naughty",
+                      "star-struck"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "flirty_10",
+                    "version": 1,
+                    "file": "Face%20with%20hand%20over%20mouth/3D/face_with_hand_over_mouth_3d.png",
+                    "emojis": [
+                      "🤭"
+                    ],
+                    "tags": [
+                      "flirt",
+                      "wink",
+                      "hot",
+                      "naughty",
+                      "face with hand over mouth"
+                    ],
+                    "qualified": true
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "key": "romantic_symbols",
+            "title": "Romantic Symbols",
+            "type": "pack",
+            "sortOrder": 11,
+            "lock": null,
+            "thumbUrl": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Infinity/3D/infinity_3d.png",
+            "thumbUrlWebp": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Infinity/3D/infinity_3d.png",
+            "tags": [
+              "romantic",
+              "symbol",
+              "forever",
+              "infinity",
+              "dove"
+            ],
+            "musicContent": {
+              "url": null,
+              "exta": {
+                "name": "Romantic Symbols",
+                "authorName": "Love Sticker",
+                "stickerType": "pack",
+                "isAnimated": false,
+                "resourceUrlPrefix": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets",
+                "resourceVersion": 1,
+                "trayStickerId": "romantic_symbols_01",
+                "updated": 1796926180062,
+                "stickers": [
+                  {
+                    "id": "romantic_symbols_01",
+                    "version": 1,
+                    "file": "Infinity/3D/infinity_3d.png",
+                    "emojis": [
+                      "♾️"
+                    ],
+                    "tags": [
+                      "romantic",
+                      "symbol",
+                      "forever",
+                      "infinity",
+                      "dove",
+                      "infinity"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "romantic_symbols_02",
+                    "version": 1,
+                    "file": "Heart%20suit/3D/heart_suit_3d.png",
+                    "emojis": [
+                      "♥️"
+                    ],
+                    "tags": [
+                      "romantic",
+                      "symbol",
+                      "forever",
+                      "infinity",
+                      "dove",
+                      "heart suit"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "romantic_symbols_03",
+                    "version": 1,
+                    "file": "Beating%20heart/3D/beating_heart_3d.png",
+                    "emojis": [
+                      "💓"
+                    ],
+                    "tags": [
+                      "romantic",
+                      "symbol",
+                      "forever",
+                      "infinity",
+                      "dove",
+                      "beating heart"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "romantic_symbols_04",
+                    "version": 1,
+                    "file": "Anatomical%20heart/3D/anatomical_heart_3d.png",
+                    "emojis": [
+                      "🫀"
+                    ],
+                    "tags": [
+                      "romantic",
+                      "symbol",
+                      "forever",
+                      "infinity",
+                      "dove",
+                      "anatomical heart"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "romantic_symbols_05",
+                    "version": 1,
+                    "file": "Love%20hotel/3D/love_hotel_3d.png",
+                    "emojis": [
+                      "🏩"
+                    ],
+                    "tags": [
+                      "romantic",
+                      "symbol",
+                      "forever",
+                      "infinity",
+                      "dove",
+                      "love hotel"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "romantic_symbols_06",
+                    "version": 1,
+                    "file": "Locked%20with%20key/3D/locked_with_key_3d.png",
+                    "emojis": [
+                      "🔐"
+                    ],
+                    "tags": [
+                      "romantic",
+                      "symbol",
+                      "forever",
+                      "infinity",
+                      "dove",
+                      "locked with key"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "romantic_symbols_07",
+                    "version": 1,
+                    "file": "Key/3D/key_3d.png",
+                    "emojis": [
+                      "🔑"
+                    ],
+                    "tags": [
+                      "romantic",
+                      "symbol",
+                      "forever",
+                      "infinity",
+                      "dove",
+                      "key"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "romantic_symbols_08",
+                    "version": 1,
+                    "file": "Link/3D/link_3d.png",
+                    "emojis": [
+                      "🔗"
+                    ],
+                    "tags": [
+                      "romantic",
+                      "symbol",
+                      "forever",
+                      "infinity",
+                      "dove",
+                      "link"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "romantic_symbols_09",
+                    "version": 1,
+                    "file": "Dove/3D/dove_3d.png",
+                    "emojis": [
+                      "🕊️"
+                    ],
+                    "tags": [
+                      "romantic",
+                      "symbol",
+                      "forever",
+                      "infinity",
+                      "dove",
+                      "dove"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "romantic_symbols_10",
+                    "version": 1,
+                    "file": "Sparkles/3D/sparkles_3d.png",
+                    "emojis": [
+                      "✨"
+                    ],
+                    "tags": [
+                      "romantic",
+                      "symbol",
+                      "forever",
+                      "infinity",
+                      "dove",
+                      "sparkles"
+                    ],
+                    "qualified": true
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "key": "couple_love",
+            "title": "Couple Love",
+            "type": "pack",
+            "sortOrder": 12,
+            "lock": null,
+            "thumbUrl": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/stickers/couple_love/tray.png",
+            "thumbUrlWebp": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/stickers/couple_love/01.webp",
+            "tags": [
+              "couple",
+              "love"
+            ],
+            "musicContent": {
+              "url": null,
+              "exta": {
+                "name": "Couple Love",
+                "authorName": "Love Sticker",
+                "stickerType": "pack",
+                "isAnimated": false,
+                "resourceUrlPrefix": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/stickers",
+                "resourceVersion": 1,
+                "trayStickerId": "couple_love_01",
+                "updated": 1796927746080,
+                "stickers": [
+                  {
+                    "id": "couple_love_01",
+                    "version": 1,
+                    "file": "couple_love/01.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "couple",
+                      "love"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "couple_love_02",
+                    "version": 1,
+                    "file": "couple_love/02.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "couple",
+                      "love"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "couple_love_03",
+                    "version": 1,
+                    "file": "couple_love/03.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "couple",
+                      "love"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "couple_love_04",
+                    "version": 1,
+                    "file": "couple_love/04.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "couple",
+                      "love"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "couple_love_05",
+                    "version": 1,
+                    "file": "couple_love/05.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "couple",
+                      "love"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "couple_love_06",
+                    "version": 1,
+                    "file": "couple_love/06.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "couple",
+                      "love"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "couple_love_07",
+                    "version": 1,
+                    "file": "couple_love/07.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "couple",
+                      "love"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "couple_love_08",
+                    "version": 1,
+                    "file": "couple_love/08.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "couple",
+                      "love"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "couple_love_09",
+                    "version": 1,
+                    "file": "couple_love/09.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "couple",
+                      "love"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "couple_love_10",
+                    "version": 1,
+                    "file": "couple_love/10.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "couple",
+                      "love"
+                    ],
+                    "qualified": true
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "key": "cute_love",
+            "title": "Cute Love",
+            "type": "pack",
+            "sortOrder": 13,
+            "lock": null,
+            "thumbUrl": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/stickers/cute_love/tray.png",
+            "thumbUrlWebp": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/stickers/cute_love/01.webp",
+            "tags": [
+              "cute",
+              "love"
+            ],
+            "musicContent": {
+              "url": null,
+              "exta": {
+                "name": "Cute Love",
+                "authorName": "Love Sticker",
+                "stickerType": "pack",
+                "isAnimated": false,
+                "resourceUrlPrefix": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/stickers",
+                "resourceVersion": 1,
+                "trayStickerId": "cute_love_01",
+                "updated": 1796927747000,
+                "stickers": [
+                  {
+                    "id": "cute_love_01",
+                    "version": 1,
+                    "file": "cute_love/01.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "cute",
+                      "love"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "cute_love_02",
+                    "version": 1,
+                    "file": "cute_love/02.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "cute",
+                      "love"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "cute_love_03",
+                    "version": 1,
+                    "file": "cute_love/03.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "cute",
+                      "love"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "cute_love_04",
+                    "version": 1,
+                    "file": "cute_love/04.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "cute",
+                      "love"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "cute_love_05",
+                    "version": 1,
+                    "file": "cute_love/05.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "cute",
+                      "love"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "cute_love_06",
+                    "version": 1,
+                    "file": "cute_love/06.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "cute",
+                      "love"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "cute_love_07",
+                    "version": 1,
+                    "file": "cute_love/07.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "cute",
+                      "love"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "cute_love_08",
+                    "version": 1,
+                    "file": "cute_love/08.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "cute",
+                      "love"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "cute_love_09",
+                    "version": 1,
+                    "file": "cute_love/09.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "cute",
+                      "love"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "cute_love_10",
+                    "version": 1,
+                    "file": "cute_love/10.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "cute",
+                      "love"
+                    ],
+                    "qualified": true
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "key": "animated_hearts",
+            "title": "Animated Hearts",
+            "type": "pack",
+            "sortOrder": 14,
+            "lock": null,
+            "thumbUrl": "https://fonts.gstatic.com/s/e/notoemoji/latest/2764_fe0f/512.webp",
+            "thumbUrlWebp": "https://fonts.gstatic.com/s/e/notoemoji/latest/2764_fe0f/512.webp",
+            "tags": [
+              "animated",
+              "heart",
+              "love",
+              "hot"
+            ],
+            "musicContent": {
+              "url": null,
+              "exta": {
+                "name": "Animated Hearts",
+                "authorName": "Google Noto Emoji",
+                "stickerType": "pack",
+                "isAnimated": true,
+                "resourceUrlPrefix": "https://fonts.gstatic.com/s/e/notoemoji/latest",
+                "resourceVersion": 1,
+                "trayStickerId": "animated_hearts_01",
+                "updated": 1796926974619,
+                "stickers": [
+                  {
+                    "id": "animated_hearts_01",
+                    "version": 1,
+                    "file": "2764_fe0f/512.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "animated",
+                      "heart",
+                      "love",
+                      "hot"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "animated_hearts_02",
+                    "version": 1,
+                    "file": "1f496/512.webp",
+                    "emojis": [
+                      "💖"
+                    ],
+                    "tags": [
+                      "animated",
+                      "heart",
+                      "love",
+                      "hot"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "animated_hearts_03",
+                    "version": 1,
+                    "file": "1f497/512.webp",
+                    "emojis": [
+                      "💗"
+                    ],
+                    "tags": [
+                      "animated",
+                      "heart",
+                      "love",
+                      "hot"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "animated_hearts_04",
+                    "version": 1,
+                    "file": "1f493/512.webp",
+                    "emojis": [
+                      "💓"
+                    ],
+                    "tags": [
+                      "animated",
+                      "heart",
+                      "love",
+                      "hot"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "animated_hearts_05",
+                    "version": 1,
+                    "file": "1f49e/512.webp",
+                    "emojis": [
+                      "💞"
+                    ],
+                    "tags": [
+                      "animated",
+                      "heart",
+                      "love",
+                      "hot"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "animated_hearts_06",
+                    "version": 1,
+                    "file": "1f495/512.webp",
+                    "emojis": [
+                      "💕"
+                    ],
+                    "tags": [
+                      "animated",
+                      "heart",
+                      "love",
+                      "hot"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "animated_hearts_07",
+                    "version": 1,
+                    "file": "1f498/512.webp",
+                    "emojis": [
+                      "💘"
+                    ],
+                    "tags": [
+                      "animated",
+                      "heart",
+                      "love",
+                      "hot"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "animated_hearts_08",
+                    "version": 1,
+                    "file": "2763_fe0f/512.webp",
+                    "emojis": [
+                      "❣️"
+                    ],
+                    "tags": [
+                      "animated",
+                      "heart",
+                      "love",
+                      "hot"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "animated_hearts_09",
+                    "version": 1,
+                    "file": "2764_fe0f_200d_1f525/512.webp",
+                    "emojis": [
+                      "❤️‍🔥"
+                    ],
+                    "tags": [
+                      "animated",
+                      "heart",
+                      "love",
+                      "hot"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "animated_hearts_10",
+                    "version": 1,
+                    "file": "1fa77/512.webp",
+                    "emojis": [
+                      "🩷"
+                    ],
+                    "tags": [
+                      "animated",
+                      "heart",
+                      "love",
+                      "hot"
+                    ],
+                    "qualified": true
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "key": "animated_love",
+            "title": "Animated Love",
+            "type": "pack",
+            "sortOrder": 15,
+            "lock": null,
+            "thumbUrl": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f970/512.webp",
+            "thumbUrlWebp": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f970/512.webp",
+            "tags": [
+              "animated",
+              "love",
+              "kiss",
+              "romantic"
+            ],
+            "musicContent": {
+              "url": null,
+              "exta": {
+                "name": "Animated Love",
+                "authorName": "Google Noto Emoji",
+                "stickerType": "pack",
+                "isAnimated": true,
+                "resourceUrlPrefix": "https://fonts.gstatic.com/s/e/notoemoji/latest",
+                "resourceVersion": 1,
+                "trayStickerId": "animated_love_01",
+                "updated": 1796926983877,
+                "stickers": [
+                  {
+                    "id": "animated_love_01",
+                    "version": 1,
+                    "file": "1f970/512.webp",
+                    "emojis": [
+                      "🥰"
+                    ],
+                    "tags": [
+                      "animated",
+                      "love",
+                      "kiss",
+                      "romantic"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "animated_love_02",
+                    "version": 1,
+                    "file": "1f60d/512.webp",
+                    "emojis": [
+                      "😍"
+                    ],
+                    "tags": [
+                      "animated",
+                      "love",
+                      "kiss",
+                      "romantic"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "animated_love_03",
+                    "version": 1,
+                    "file": "1f618/512.webp",
+                    "emojis": [
+                      "😘"
+                    ],
+                    "tags": [
+                      "animated",
+                      "love",
+                      "kiss",
+                      "romantic"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "animated_love_04",
+                    "version": 1,
+                    "file": "1f61a/512.webp",
+                    "emojis": [
+                      "😚"
+                    ],
+                    "tags": [
+                      "animated",
+                      "love",
+                      "kiss",
+                      "romantic"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "animated_love_05",
+                    "version": 1,
+                    "file": "1f617/512.webp",
+                    "emojis": [
+                      "😗"
+                    ],
+                    "tags": [
+                      "animated",
+                      "love",
+                      "kiss",
+                      "romantic"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "animated_love_06",
+                    "version": 1,
+                    "file": "1f63d/512.webp",
+                    "emojis": [
+                      "😽"
+                    ],
+                    "tags": [
+                      "animated",
+                      "love",
+                      "kiss",
+                      "romantic"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "animated_love_07",
+                    "version": 1,
+                    "file": "1f48b/512.webp",
+                    "emojis": [
+                      "💋"
+                    ],
+                    "tags": [
+                      "animated",
+                      "love",
+                      "kiss",
+                      "romantic"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "animated_love_08",
+                    "version": 1,
+                    "file": "1f339/512.webp",
+                    "emojis": [
+                      "🌹"
+                    ],
+                    "tags": [
+                      "animated",
+                      "love",
+                      "kiss",
+                      "romantic"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "animated_love_09",
+                    "version": 1,
+                    "file": "1f490/512.webp",
+                    "emojis": [
+                      "💐"
+                    ],
+                    "tags": [
+                      "animated",
+                      "love",
+                      "kiss",
+                      "romantic"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "animated_love_10",
+                    "version": 1,
+                    "file": "1f48c/512.webp",
+                    "emojis": [
+                      "💌"
+                    ],
+                    "tags": [
+                      "animated",
+                      "love",
+                      "kiss",
+                      "romantic"
+                    ],
+                    "qualified": true
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "key": "christmas",
+            "title": "Merry Christmas",
+            "type": "pack",
+            "sortOrder": 16,
+            "lock": null,
+            "thumbUrl": "https://fonts.gstatic.com/s/e/notoemoji/latest/26c4/512.webp",
+            "thumbUrlWebp": "https://fonts.gstatic.com/s/e/notoemoji/latest/26c4/512.webp",
+            "tags": [
+              "animated",
+              "christmas",
+              "xmas",
+              "santa",
+              "winter"
+            ],
+            "musicContent": {
+              "url": null,
+              "exta": {
+                "name": "Merry Christmas",
+                "authorName": "Google Noto Emoji",
+                "stickerType": "pack",
+                "isAnimated": true,
+                "resourceUrlPrefix": "https://fonts.gstatic.com/s/e/notoemoji/latest",
+                "resourceVersion": 1,
+                "trayStickerId": "christmas_01",
+                "updated": 1796926993981,
+                "stickers": [
+                  {
+                    "id": "christmas_01",
+                    "version": 1,
+                    "file": "26c4/512.webp",
+                    "emojis": [
+                      "⛄"
+                    ],
+                    "tags": [
+                      "animated",
+                      "christmas",
+                      "xmas",
+                      "santa",
+                      "winter"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "christmas_02",
+                    "version": 1,
+                    "file": "2603_fe0f/512.webp",
+                    "emojis": [
+                      "☃️"
+                    ],
+                    "tags": [
+                      "animated",
+                      "christmas",
+                      "xmas",
+                      "santa",
+                      "winter"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "christmas_03",
+                    "version": 1,
+                    "file": "1f514/512.webp",
+                    "emojis": [
+                      "🔔"
+                    ],
+                    "tags": [
+                      "animated",
+                      "christmas",
+                      "xmas",
+                      "santa",
+                      "winter"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "christmas_04",
+                    "version": 1,
+                    "file": "1f31f/512.webp",
+                    "emojis": [
+                      "🌟"
+                    ],
+                    "tags": [
+                      "animated",
+                      "christmas",
+                      "xmas",
+                      "santa",
+                      "winter"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "christmas_05",
+                    "version": 1,
+                    "file": "1f389/512.webp",
+                    "emojis": [
+                      "🎉"
+                    ],
+                    "tags": [
+                      "animated",
+                      "christmas",
+                      "xmas",
+                      "santa",
+                      "winter"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "christmas_06",
+                    "version": 1,
+                    "file": "1f38a/512.webp",
+                    "emojis": [
+                      "🎊"
+                    ],
+                    "tags": [
+                      "animated",
+                      "christmas",
+                      "xmas",
+                      "santa",
+                      "winter"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "christmas_07",
+                    "version": 1,
+                    "file": "1f36a/512.webp",
+                    "emojis": [
+                      "🍪"
+                    ],
+                    "tags": [
+                      "animated",
+                      "christmas",
+                      "xmas",
+                      "santa",
+                      "winter"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "christmas_08",
+                    "version": 1,
+                    "file": "2728/512.webp",
+                    "emojis": [
+                      "✨"
+                    ],
+                    "tags": [
+                      "animated",
+                      "christmas",
+                      "xmas",
+                      "santa",
+                      "winter"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "christmas_09",
+                    "version": 1,
+                    "file": "1f386/512.webp",
+                    "emojis": [
+                      "🎆"
+                    ],
+                    "tags": [
+                      "animated",
+                      "christmas",
+                      "xmas",
+                      "santa",
+                      "winter"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "christmas_10",
+                    "version": 1,
+                    "file": "1f37e/512.webp",
+                    "emojis": [
+                      "🍾"
+                    ],
+                    "tags": [
+                      "animated",
+                      "christmas",
+                      "xmas",
+                      "santa",
+                      "winter"
+                    ],
+                    "qualified": true
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "key": "hand_drawn_couple",
+            "title": "Hand Drawn Couple",
+            "type": "pack",
+            "sortOrder": 17,
+            "lock": null,
+            "thumbUrl": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/stickers/hand_drawn_couple/tray.png",
+            "thumbUrlWebp": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/stickers/hand_drawn_couple/01.webp",
+            "tags": [
+              "hand",
+              "drawn",
+              "couple"
+            ],
+            "musicContent": {
+              "url": null,
+              "exta": {
+                "name": "Hand Drawn Couple",
+                "authorName": "Love Sticker",
+                "stickerType": "pack",
+                "isAnimated": false,
+                "resourceUrlPrefix": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/stickers",
+                "resourceVersion": 1,
+                "trayStickerId": "hand_drawn_couple_01",
+                "updated": 1796927752468,
+                "stickers": [
+                  {
+                    "id": "hand_drawn_couple_01",
+                    "version": 1,
+                    "file": "hand_drawn_couple/01.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_02",
+                    "version": 1,
+                    "file": "hand_drawn_couple/02.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_03",
+                    "version": 1,
+                    "file": "hand_drawn_couple/03.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_04",
+                    "version": 1,
+                    "file": "hand_drawn_couple/04.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_05",
+                    "version": 1,
+                    "file": "hand_drawn_couple/05.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_06",
+                    "version": 1,
+                    "file": "hand_drawn_couple/06.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_07",
+                    "version": 1,
+                    "file": "hand_drawn_couple/07.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_08",
+                    "version": 1,
+                    "file": "hand_drawn_couple/08.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_09",
+                    "version": 1,
+                    "file": "hand_drawn_couple/09.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_10",
+                    "version": 1,
+                    "file": "hand_drawn_couple/10.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_11",
+                    "version": 1,
+                    "file": "hand_drawn_couple/11.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_12",
+                    "version": 1,
+                    "file": "hand_drawn_couple/12.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_13",
+                    "version": 1,
+                    "file": "hand_drawn_couple/13.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_14",
+                    "version": 1,
+                    "file": "hand_drawn_couple/14.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_15",
+                    "version": 1,
+                    "file": "hand_drawn_couple/15.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_16",
+                    "version": 1,
+                    "file": "hand_drawn_couple/16.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_17",
+                    "version": 1,
+                    "file": "hand_drawn_couple/17.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_18",
+                    "version": 1,
+                    "file": "hand_drawn_couple/18.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_19",
+                    "version": 1,
+                    "file": "hand_drawn_couple/19.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_20",
+                    "version": 1,
+                    "file": "hand_drawn_couple/20.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_21",
+                    "version": 1,
+                    "file": "hand_drawn_couple/21.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_22",
+                    "version": 1,
+                    "file": "hand_drawn_couple/22.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_23",
+                    "version": 1,
+                    "file": "hand_drawn_couple/23.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_24",
+                    "version": 1,
+                    "file": "hand_drawn_couple/24.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_25",
+                    "version": 1,
+                    "file": "hand_drawn_couple/25.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_26",
+                    "version": 1,
+                    "file": "hand_drawn_couple/26.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_27",
+                    "version": 1,
+                    "file": "hand_drawn_couple/27.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_28",
+                    "version": 1,
+                    "file": "hand_drawn_couple/28.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_29",
+                    "version": 1,
+                    "file": "hand_drawn_couple/29.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  },
+                  {
+                    "id": "hand_drawn_couple_30",
+                    "version": 1,
+                    "file": "hand_drawn_couple/30.webp",
+                    "emojis": [
+                      "❤️"
+                    ],
+                    "tags": [
+                      "hand",
+                      "drawn",
+                      "couple"
+                    ],
+                    "qualified": true
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
