@@ -1,0 +1,188 @@
+{
+    "result": true,
+    "data": {
+        "locale": "en_US",
+        "categories": [
+            {
+                "category": "hello",
+                "query": "hello",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/hello.gif"
+            },
+            {
+                "category": "lol",
+                "query": "lol",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/lol.gif"
+            },
+            {
+                "category": "love",
+                "query": "love",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/love.gif"
+            },
+            {
+                "category": "happy birthday",
+                "query": "happy birthday",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/happy_birthday.gif"
+            },
+            {
+                "category": "thank you",
+                "query": "thank you",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/thank_you.gif"
+            },
+            {
+                "category": "excited",
+                "query": "excited",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/excited.gif"
+            },
+            {
+                "category": "yes",
+                "query": "yes",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/yes.gif"
+            },
+            {
+                "category": "no",
+                "query": "no",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/no.gif"
+            },
+            {
+                "category": "sorry",
+                "query": "sorry",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/sorry.gif"
+            },
+            {
+                "category": "happy",
+                "query": "happy",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/happy.gif"
+            },
+            {
+                "category": "sad",
+                "query": "sad",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/sad.gif"
+            },
+            {
+                "category": "thumbs up",
+                "query": "thumbs up",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/thumbs_up.gif"
+            },
+            {
+                "category": "scared",
+                "query": "scared",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/scared.gif"
+            },
+            {
+                "category": "bye",
+                "query": "bye",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/bye.gif"
+            },
+            {
+                "category": "confused",
+                "query": "confused",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/confused.gif"
+            },
+            {
+                "category": "angry",
+                "query": "angry",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/angry.gif"
+            },
+            {
+                "category": "hungry",
+                "query": "hungry",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/hungry.gif"
+            },
+            {
+                "category": "kiss",
+                "query": "kiss",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/kiss.gif"
+            },
+            {
+                "category": "please",
+                "query": "please",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/please.gif"
+            },
+            {
+                "category": "surprised",
+                "query": "surprised",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/surprised.gif"
+            },
+            {
+                "category": "nervous",
+                "query": "nervous",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/nervous.gif"
+            },
+            {
+                "category": "embarrassed",
+                "query": "embarrassed",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/embarrassed.gif"
+            },
+            {
+                "category": "ok",
+                "query": "ok",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/ok.gif"
+            },
+            {
+                "category": "congratulations",
+                "query": "congratulations",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/congratulations.gif"
+            },
+            {
+                "category": "hugs",
+                "query": "hugs",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/hugs.gif"
+            },
+            {
+                "category": "good luck",
+                "query": "good luck",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/good_luck.gif"
+            },
+            {
+                "category": "dance",
+                "query": "dance",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/dance.gif"
+            },
+            {
+                "category": "clapping",
+                "query": "clapping",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/clapping.gif"
+            },
+            {
+                "category": "bored",
+                "query": "bored",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/bored.gif"
+            },
+            {
+                "category": "wink",
+                "query": "wink",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/wink.gif"
+            },
+            {
+                "category": "smile",
+                "query": "smile",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/smile.gif"
+            },
+            {
+                "category": "aww",
+                "query": "aww",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/aww.gif"
+            },
+            {
+                "category": "high five",
+                "query": "high five",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/high_five.gif"
+            },
+            {
+                "category": "good morning",
+                "query": "good morning",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/good_morning.gif"
+            },
+            {
+                "category": "youre welcome",
+                "query": "youre welcome",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/youre_welcome.gif"
+            },
+            {
+                "category": "good night",
+                "query": "good night",
+                "preview_url": "https://raw.githubusercontent.com/Milind3707/LoveSticker/main/gifs/good_night.gif"
+            }
+        ]
+    }
+}
